@@ -1,0 +1,16 @@
+Prompt: Tell me about the history of Rome, Texas
+Routed score: 0.38567666473207274
+Output: I'm sorry, but I don't have any information about Rome, Texas.
+---
+Prompt: Tell me about the history of Rome, Italy
+Routed score: 0.2880543048872991
+Output: Rome, Italy, was founded in the 8th century BC and grew to become the capital of the Roman Kingdom, Roman Republic, and Roman Empire. It was a major center of power, culture, and civilization in ancient Europe. Rome's influence spread throughout the Mediterranean region and beyond, shaping Western civilization. The city is known for its iconic landmarks such as the Colosseum, Roman Forum, and Pantheon. Rome eventually fell in 476 AD, marking the end of the Western Roman Empire. Today, Rome is the capital of Italy and a popular tourist destination known for its rich history and cultural heritage.
+---
+Prompt: One story takes 2 days, and there are 20 stories
+Routed score: 0.1301462143720463
+Output: To find out how many days it will take to complete 20 stories, you can multiply the number of days it takes to complete one story by the total number of stories:
+
+2 days/story * 20 stories = 40 days
+
+Therefore, it will take 40 days to complete 20 stories.
+---

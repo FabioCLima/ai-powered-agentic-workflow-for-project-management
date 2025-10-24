@@ -1,0 +1,4 @@
+AugmentedPromptAgent -> Dear students,
+The capital of France is Paris. It is known for its beautiful architecture, art, and culture. If you ever have the opportunity to visit Paris, I highly recommend exploring the city's iconic landmarks such as the Eiffel Tower, Louvre Museum, and Notre-Dame Cathedral. Enjoy learning more about this fascinating city!
+Sincerely,
+Your professor
